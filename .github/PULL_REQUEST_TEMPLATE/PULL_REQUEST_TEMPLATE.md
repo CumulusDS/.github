@@ -1,23 +1,20 @@
 # Summary
-- What does this PR do?
-- Does this resolve or close an issue (or issues)?
-  - Unless there is specific reason to not close an issue, [be sure to use GitHub closing syntax][closing-syntax] as this will mark the issue as complete.
-  - Issue in the same repository:
-    - `KEYWORD #ISSUE-NUMBER`
-      - `"Closes #123456789"`
-  - Issue in a different repository:
-    - `KEYWORD OWNER/REPOSITORY#ISSUE-NUMBER`
-      - `Fixes CumulusDS/awesome-repo#100`
-  - Multiple issues:
-    - Use full syntax for each issue.
-      - `Resolves #10, resolves #123, resolves CumulusDS/awesome-repo#100`
-
+<!-- What does this PR do, and why? Link to the relevant ticket or issue. -->
+- [be sure to use GitHub closing syntax][closing-syntax] as this will mark the issue as complete.
 
 # Changes
-## Interface
-<!--
-- Is there a change to the package's interface?
--->
+## Type of Change
+<!-- Check all that apply -->
+- [ ] Bug fix
+- [ ] New feature
+- [ ] Refactor / tech debt
+- [ ] Performance improvement
+- [ ] Docs / config only
+- [ ] Breaking change ⚠️
+
+## Breaking Changes
+<!-- If this is a breaking change, describe what breaks and how consumers should migrate. -->
+N/A
 
 ## Developer
 <!--
@@ -63,5 +60,8 @@ as well as additional test coverage added.
 - Is SQA Review & Approval necessary to ensure this change works as expected?
   - [ ] yes
   - [ ] no
+
+## Screenshots / Recordings
+<!-- Required for any UI changes. Delete if not applicable. -->
 
 [closing-syntax]: https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword
